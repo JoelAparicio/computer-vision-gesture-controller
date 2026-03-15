@@ -141,4 +141,4 @@ Examples of labels detected by rules:
 
 ## Author
 
-Maintained by the repository owner.
+Maintained by Joel Aparicio.
