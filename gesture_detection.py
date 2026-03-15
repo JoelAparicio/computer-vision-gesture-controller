@@ -1,7 +1,6 @@
 import cv2
 import mediapipe as mp
 import numpy as np
-from math import acos, degrees
 
 
 def calculate_distance(x1, y1, x2, y2):
