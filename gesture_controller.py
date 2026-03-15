@@ -1,9 +1,8 @@
+import math
+import os
+
 import cv2
 import mediapipe as mp
-import math
-import numpy as np
-import time
-import os
 import pyautogui
 
 
@@ -141,7 +140,8 @@ def main():
                     if dist_8_6 < 30:
                         texto2 = "captura"
                         screenshot = pyautogui.screenshot()
-                        screenshot.save("screenshot.png")
+                        os.makedirs("assets/evidence", exist_ok=True)
+                        screenshot.save("assets/evidence/screenshot.png")
 
             elif dedos[0] == 0 and dedos[1] == 1 and dedos[2] == 1 and dedos[3] == 0 and dedos[4] == 0:
 

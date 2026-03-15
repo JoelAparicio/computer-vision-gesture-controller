@@ -1,9 +1,6 @@
 import cv2
 import mediapipe as mp
 import math
-import numpy as np
-from math import acos, degrees
-import time
 
 
 class principal:
