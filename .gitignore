@@ -1,18 +1,47 @@
-# Python artifacts
+# Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
 *.pyo
 *.pyd
+*$py.class
+
+# C extensions
 *.so
+
+# Packaging / distribution
 .Python
+build/
+dist/
+site/
+.eggs/
+*.egg
+*.egg-info/
+pip-wheel-metadata/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
 .pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+
+# Type checker / linters
 .mypy_cache/
+.pyre/
+.pytype/
 .ruff_cache/
 
 # Virtual environments
 .venv/
 venv/
 env/
+ENV/
 
 # IDE/editor files
 .idea/
@@ -21,9 +50,20 @@ env/
 *.swo
 *~
 
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment and local config
+.env
+.env.*
+*.local
+
 # OS files
 .DS_Store
 Thumbs.db
 
-# Runtime outputs
+# Runtime outputs and caches
 *.log
+.cache/
+tmp/
+temp/

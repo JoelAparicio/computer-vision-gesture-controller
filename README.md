@@ -42,9 +42,6 @@ Procedural implementation focused on gesture labeling in the video stream.
 ### `prototype_gesture_test.py`
 Early simplified variant used as a prototype/reference.
 
-### `assets/evidence/screenshot.png`
-Project evidence image used in this README.
-
 ## Tech stack
 
 - **Python**
@@ -56,7 +53,7 @@ Project evidence image used in this README.
 ## Installation
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/JoelAparicio/computer-vision-gesture-controller.git
 cd computer-vision-gesture-controller
 python -m venv .venv
 source .venv/bin/activate  # Linux/macOS
@@ -87,6 +84,17 @@ python prototype_gesture_test.py
 
 Press `Esc` to exit.
 
+## Demo
+
+### Current visual preview
+
+![Gesture controller system screenshot](assets/images/system-screenshot.png)
+
+### Planned animated demo
+
+A repository-ready demo folder is prepared at `assets/demo/`.
+Drop an animation named `assets/demo/gesture-controller-demo.gif` to embed a full real-time gesture walkthrough in this section.
+
 ## Supported gestures and mapped actions
 
 > Notes:
@@ -100,7 +108,7 @@ Press `Esc` to exit.
 | All fingers up | `Posicion inicial` | State/reset label |
 | Index up only, hand moved left of center | `ventana anterior` | `Alt + Left` |
 | Index up only, hand moved right of center | `ventana siguiente` | `Alt + Right` |
-| Index up only + index-tip near index-joint | `captura` | Save screenshot to `assets/evidence/screenshot.png` |
+| Index up only + index-tip near index-joint | `captura` | Save screenshot to `assets/images/system-screenshot.png` |
 | Index + middle up, moved left of center | `deshacer` | `Ctrl + Z` |
 | Index + middle up, moved right of center | `rehacer` | `Ctrl + Y` |
 | Thumb + index up with medium pinch distance | `ampliar` | `Ctrl + +` |
@@ -119,9 +127,13 @@ Examples of labels detected by rules:
 - `Deslizar derecha`
 - `Deslizar izquierda`
 
-## Screenshots / demo
+## Key Technical Takeaways
 
-![Gesture controller evidence screenshot](assets/evidence/screenshot.png)
+- Implements a real-time computer vision interaction loop using MediaPipe Hands landmarks and OpenCV frame processing.
+- Uses geometric heuristics (finger states and inter-landmark distances) to translate hand posture into deterministic gesture commands.
+- Demonstrates practical integration between perception (gesture detection) and actuation (`pyautogui` desktop actions).
+- Highlights a core real-time systems challenge: avoiding repeated per-frame triggers without losing responsiveness.
+- Shows the value of separating gesture interpretation from action execution to improve maintainability and future scaling.
 
 ## Limitations
 
